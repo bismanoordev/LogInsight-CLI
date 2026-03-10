@@ -1,0 +1,6 @@
+INFO: Server started
+INFO: User logged in
+WARNING: Slow response
+ERROR: Database connection failed
+INFO: Request completed
+ERROR: Timeout error

@@ -1,0 +1,25 @@
+{
+  "name": "loginsight-cli",
+  "version": "1.0.0",
+  "description": "LogInsight CLI: stream-based log analyzer with worker threads.",
+  "bin": {
+    "loginsight": "./bin/loginsight.js"
+  },
+  "type": "module",
+  "main": "src/analyzer.js",
+  "scripts": {
+    "start": "node bin/loginsight.js logs/sample.log",
+    "analyze": "node bin/loginsight.js logs/sample.log --workers 2 --json"
+  },
+  "keywords": [
+    "cli",
+    "nodejs",
+    "worker-threads",
+    "log-analysis",
+    "streams"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
